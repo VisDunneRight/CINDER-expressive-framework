@@ -1,0 +1,13 @@
+{
+  "name": "7c290de8cf399d2d",
+  "main": "7c290de8cf399d2d@1426.js",
+  "version": "1426.0.0",
+  "homepage": "https://observablehq.com/d/7c290de8cf399d2d",
+  "author": {
+    "name": "Author's Workspace",
+  },
+  "type": "module",
+  "peerDependencies": {
+    "@observablehq/runtime": "4 - 5"
+  }
+}
